@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/backend/(.*)",
+      "destination": "/backend/index.js"
+    },
+    {
+      "source": "/frontend/(.*)",
+      "destination": "/frontend/src/main.jsx"
+    }
+  ]
+}
